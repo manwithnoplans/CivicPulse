@@ -1,0 +1,36 @@
+# Node.js dependencies
+node_modules/
+
+# Next.js build files
+.next/
+out/
+*.tsbuildinfo
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# ML model cache
+.cache/
+model_cache/
+
+# Deployment files
+.vercel/
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Backup archives
+*.zip
